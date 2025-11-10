@@ -1,0 +1,11 @@
+38777be2962863a7dc6c7c0c153e6a35 *DESCRIPTION
+c348fe653ebb2de2b7493517627032e1 *LICENSE
+9e631f6c1f2a2cc366e49c7ab55eeafa *NAMESPACE
+e9646076c7bc36bc683174ecad99eb03 *R/as_toon.R
+3b599d8e0aeb2e38b1eaf57b51ef15d9 *R/toon.R
+3fcc5e98ae406470db85a0c287fef0be *README.md
+0c75c80b462f28fb30058d11cbeb534c *man/as_toon.Rd
+471ec5dee362108879d05e239ff9c3c8 *man/figures/toon.png
+5d23214417a20ead821baa654e082437 *man/toon.Rd
+17da84bdef22422654378c501d015ef3 *tests/testthat.R
+34a7eafd9296f6cae414d9268b81f366 *tests/testthat/test-as_toon.R
